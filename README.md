@@ -2,7 +2,12 @@
 
 A CS571 dashboard with three D3 views for AI company relationships, financial comparisons, and compute deals.
 
-[Open the dashboard](https://rayanical.github.io/ai-money-machine/)
+The dashboard is hosted on GitHub Pages: [open AI Money Machine](https://rayanical.github.io/ai-money-machine/).
+
+## Project documents
+
+- [Demo introduction slides](docs/demo-introduction.pdf)
+- [Optional user evaluation](docs/user-evaluation.pdf)
 
 ## Run locally
 
