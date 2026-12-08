@@ -6,7 +6,7 @@ The dashboard is hosted on GitHub Pages: [open AI Money Machine](https://rayanic
 
 ## Project documents
 
-- [Demo introduction slides](docs/demo-introduction.pdf)
+- [Demo introduction slides](docs/demo-introduction.pptx)
 - [Optional user evaluation](docs/user-evaluation.pdf)
 
 ## Run locally
